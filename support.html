@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendWise – Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
+    color: #1f2937; background: #ffffff;
+  }
+  h1 { font-size: 32px; margin-bottom: 4px; }
+  h2 { font-size: 21px; margin-top: 36px; }
+  h3 { font-size: 18px; margin-bottom: 4px; }
+  .lead { color: #6b7280; margin-top: 0; }
+  .contact { background: #eef2ff; border-radius: 12px; padding: 16px 20px; }
+  a { color: #4f46e5; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; background: #111827; }
+    .contact { background: #1e1b4b; }
+    .lead { color: #9ca3af; }
+    a { color: #818cf8; }
+  }
+</style>
+</head>
+<body>
+
+<h1>SpendWise Support</h1>
+<p class="lead">Help with SpendWise, the simple personal expense tracker for iPhone.</p>
+
+<div class="contact">
+  <strong>Need help?</strong> Email <a href="mailto:ajayteja2899@gmail.com">ajayteja2899@gmail.com</a>
+  and we'll reply as soon as we can. Please include your iPhone model and iOS version.
+</div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How do I add an expense?</h3>
+<p>Tap <strong>Add Expense</strong> on the Dashboard (or <strong>+</strong> on the Transactions tab),
+enter a title and amount, pick a category and date, then tap <strong>Save</strong>.</p>
+
+<h3>How do I edit or delete an expense?</h3>
+<p>Open the <strong>Transactions</strong> tab and tap an expense to edit it. To delete, swipe left on it
+or open it and tap <strong>Delete Expense</strong>.</p>
+
+<h3>Why is my currency wrong?</h3>
+<p>SpendWise uses your iPhone's region. Go to <strong>Settings → General → Language &amp; Region → Region</strong>
+and choose your country.</p>
+
+<h3>How do I add expenses automatically from bank SMS?</h3>
+<p>iOS doesn't let apps read messages, so this uses a one-time automation in Apple's Shortcuts app:</p>
+<ol>
+  <li>Open <strong>Shortcuts</strong> → <strong>Automation</strong> → <strong>+</strong> → <strong>Message</strong>.</li>
+  <li>Set <strong>Message Contains</strong> to a word your bank uses, such as <em>debited</em> or <em>Sent</em>.</li>
+  <li>Choose <strong>Run Immediately</strong>, tap <strong>Next</strong>, then <strong>New Blank Automation</strong>.</li>
+  <li>Add the action <strong>SpendWise → Add Expense from Message</strong>.</li>
+  <li>Tap the <strong>Message</strong> field, choose <strong>Shortcut Input</strong>, then tap it again and choose <strong>Content</strong>.</li>
+  <li>Tap <strong>Done</strong>. Repeat for other words your banks use.</li>
+</ol>
+<p>Imported payments appear with a <strong>Review</strong> tag. Open one, check it and tap <strong>Save</strong>.
+OTPs, money received, refunds, failed payments and reminders are skipped automatically.
+Full steps are also in the app: tap the message icon at the top left of the Dashboard.</p>
+
+<h3>Shortcuts asks me to paste the message every time</h3>
+<p>Open the automation, tap <strong>Shortcut Input</strong> in the SpendWise action and choose
+<strong>Content</strong>. Make sure <strong>Run Immediately</strong> is selected.</p>
+
+<h3>Transfers to my own account are counted as spending</h3>
+<p>In SpendWise, tap the message icon on the Dashboard and add your name under
+<strong>Your Name</strong>, exactly as your bank writes it. Payments to that name will be skipped.</p>
+
+<h3>Is my data backed up or shared?</h3>
+<p>Your data stays on your iPhone and is never uploaded by SpendWise. It is included in your normal iCloud or
+computer backup if you have backups turned on. Deleting the app deletes its data.
+See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+</body>
+</html>
